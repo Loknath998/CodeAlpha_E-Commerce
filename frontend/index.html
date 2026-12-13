@@ -3,80 +3,305 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ShopAlpha | Modern Tech & Lifestyle Store</title>
+    <title>ShopAlpha | Premium Tech &amp; Lifestyle Store</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="css/styles.css" />
   </head>
-  <body class="min-h-screen flex flex-col">
+  <body class="min-h-screen flex flex-col bg-slate-50">
     <div id="navbar"></div>
 
     <main class="flex-1">
-      <!-- Hero Banner -->
-      <section class="bg-gradient-to-br from-indigo-700 via-indigo-600 to-violet-600 text-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
-          <div class="max-w-2xl">
-            <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider bg-white/15 text-indigo-100 mb-4">
-              CodeAlpha E-Commerce Store
-            </span>
-            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
-              Curated Gear for Everyday Productivity
-            </h1>
-            <p class="mt-4 text-base sm:text-lg text-indigo-100 leading-relaxed">
-              Explore thoughtfully designed tech peripherals, audio gear, and everyday essentials with fast checkout.
-            </p>
-            <div class="mt-6 flex flex-wrap gap-3">
-              <a href="#products-section" class="px-5 py-2.5 rounded-xl bg-white text-indigo-700 font-semibold text-sm shadow hover:bg-indigo-50 transition-colors">
-                Browse Products
-              </a>
-              <a href="cart.html" class="px-5 py-2.5 rounded-xl bg-indigo-500/40 border border-white/25 text-white font-semibold text-sm hover:bg-indigo-500/60 transition-colors">
-                View Cart
-              </a>
+      <!-- Upgraded Hero Section with Deal of the Day -->
+      <section class="relative overflow-hidden bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-900 text-white">
+        <div class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-indigo-500/20 blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 right-0 w-96 h-96 rounded-full bg-violet-500/20 blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <!-- Left Hero Copy -->
+            <div class="lg:col-span-7 space-y-6">
+              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-emerald-500/15 border border-emerald-400/30 text-emerald-300">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
+                </svg>
+                <span>Free shipping on orders over $50</span>
+              </div>
+
+              <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.12]">
+                Elevated Tech &amp; Gear for
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-300 via-sky-300 to-emerald-300">
+                  Modern Workspaces
+                </span>
+              </h1>
+
+              <p class="text-base sm:text-lg text-slate-300 max-w-xl leading-relaxed">
+                Discover studio-grade audio, precision mechanical peripherals, smart home essentials, and everyday carry designed to look sharp and perform daily.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-3.5 pt-1">
+                <a
+                  href="#products-section"
+                  class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm shadow-lg shadow-indigo-900/40 transition-colors"
+                >
+                  Shop Collection
+                </a>
+                <a
+                  href="#new-arrivals"
+                  class="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-sm backdrop-blur transition-colors"
+                >
+                  Explore New Arrivals
+                </a>
+              </div>
+
+              <div class="pt-4 grid grid-cols-3 gap-4 max-w-md border-t border-white/10 text-xs sm:text-sm">
+                <div>
+                  <p class="text-lg sm:text-xl font-extrabold text-white">24+</p>
+                  <p class="text-slate-400">Curated Products</p>
+                </div>
+                <div>
+                  <p class="text-lg sm:text-xl font-extrabold text-white">4.8 &#9733;</p>
+                  <p class="text-slate-400">Average Rating</p>
+                </div>
+                <div>
+                  <p class="text-lg sm:text-xl font-extrabold text-white">24h</p>
+                  <p class="text-slate-400">Fast Dispatch</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Deal of the Day Card -->
+            <div class="lg:col-span-5">
+              <div id="deal-of-the-day" class="bg-white text-slate-900 rounded-3xl p-5 sm:p-6 shadow-2xl border border-white/20">
+                <div class="animate-pulse space-y-4">
+                  <div class="h-5 bg-slate-100 rounded w-1/3"></div>
+                  <div class="h-52 bg-slate-100 rounded-2xl"></div>
+                  <div class="h-6 bg-slate-100 rounded w-3/4"></div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Products Section -->
-      <section id="products-section" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
-        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-8">
+      <!-- Why Shop With Us -->
+      <section id="why-us" class="bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="flex items-start gap-4 p-5 rounded-2xl bg-slate-50 border border-slate-100">
+              <div class="w-12 h-12 rounded-2xl bg-indigo-100 text-indigo-600 flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
+                </svg>
+              </div>
+              <div>
+                <h2 class="font-bold text-slate-900">Free Shipping</h2>
+                <p class="text-sm text-slate-500 mt-1">Complimentary express delivery on all orders over $50 with live tracking.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-5 rounded-2xl bg-slate-50 border border-slate-100">
+              <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+                </svg>
+              </div>
+              <div>
+                <h2 class="font-bold text-slate-900">Secure Payment</h2>
+                <p class="text-sm text-slate-500 mt-1">Protected JWT authentication, verified checkout totals, and instant order receipts.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-5 rounded-2xl bg-slate-50 border border-slate-100">
+              <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div>
+                <h2 class="font-bold text-slate-900">24/7 Support</h2>
+                <p class="text-sm text-slate-500 mt-1">Round-the-clock specialist assistance and hassle-free 30-day warranty coverage.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Categories -->
+      <section id="featured-categories" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-6">
+        <div class="flex items-end justify-between mb-6">
           <div>
-            <h2 class="text-2xl font-bold text-slate-900">Featured Products</h2>
+            <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Browse by Collection</span>
+            <h2 class="text-2xl font-extrabold text-slate-900 mt-1">Featured Categories</h2>
+          </div>
+          <a href="#products-section" class="text-sm font-semibold text-indigo-600 hover:text-indigo-700">
+            View all &rarr;
+          </a>
+        </div>
+
+        <div id="featured-categories-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+          <!-- Category cards injected by js/home.js -->
+        </div>
+      </section>
+
+      <!-- New Arrivals Horizontal Scroll -->
+      <section id="new-arrivals" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <div class="flex items-center justify-between mb-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Just Landed</span>
+            <h2 class="text-2xl font-extrabold text-slate-900 mt-1">New Arrivals</h2>
+          </div>
+          <div class="flex items-center gap-2">
+            <button
+              id="arrivals-prev"
+              type="button"
+              aria-label="Scroll left"
+              class="w-9 h-9 rounded-full bg-white border border-slate-200 hover:border-indigo-300 hover:text-indigo-600 flex items-center justify-center shadow-sm transition-colors"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+              </svg>
+            </button>
+            <button
+              id="arrivals-next"
+              type="button"
+              aria-label="Scroll right"
+              class="w-9 h-9 rounded-full bg-white border border-slate-200 hover:border-indigo-300 hover:text-indigo-600 flex items-center justify-center shadow-sm transition-colors"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div id="new-arrivals-track" class="flex gap-5 overflow-x-auto no-scrollbar scroll-smooth pb-2">
+          <!-- Horizontal cards injected by js/home.js -->
+        </div>
+      </section>
+
+      <!-- Full Product Catalog -->
+      <section id="products-section" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Complete Catalog</span>
+            <h2 class="text-2xl font-extrabold text-slate-900 mt-1">Explore All Products</h2>
             <p id="product-count" class="text-sm text-slate-500 mt-1">Loading catalog...</p>
           </div>
 
           <div class="flex flex-col sm:flex-row gap-3">
-            <div class="relative">
+            <!-- Mobile search bar -->
+            <div class="relative md:hidden">
               <input
                 id="search-input"
                 type="search"
                 placeholder="Search products..."
-                class="w-full sm:w-64 pl-9 pr-4 py-2 text-sm bg-white border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                class="w-full pl-9 pr-4 py-2 text-sm bg-white border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500"
               />
               <svg class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1010.5 18a7.5 7.5 0 006.15-3.35z" />
               </svg>
             </div>
+
+            <select
+              id="sort-select"
+              aria-label="Sort products"
+              class="px-3.5 py-2 text-sm bg-white border border-slate-200 rounded-xl text-slate-700 font-medium focus:outline-none focus:ring-2 focus:ring-indigo-500"
+            >
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating-desc">Top Rated</option>
+            </select>
           </div>
         </div>
 
         <!-- Category Filter Pills -->
         <div id="category-filters" class="flex flex-wrap gap-2 mb-8"></div>
 
-        <!-- Error / Loading / Product Grid -->
+        <!-- Status / Empty / Error State -->
         <div id="products-status" class="hidden rounded-2xl border border-slate-200 bg-white p-8 text-center"></div>
 
+        <!-- Product Grid -->
         <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           <!-- Product cards injected by js/home.js -->
         </div>
       </section>
+
+      <!-- Customer Testimonials -->
+      <section id="testimonials" class="bg-white border-t border-slate-200 py-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Customer Love</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Trusted by Thousands of Creators</h2>
+            <p class="text-sm text-slate-500 mt-2">Verified feedback from customers upgrading their daily setups with ShopAlpha.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <article class="rounded-2xl bg-slate-50 border border-slate-200/80 p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-1 text-amber-400 mb-3">
+                  <span>&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                </div>
+                <p class="text-sm text-slate-700 leading-relaxed">
+                  &ldquo;The Wireless Noise-Canceling Headphones arrived in two days and immediately transformed my deep-work sessions. Battery easily lasts all week.&rdquo;
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-slate-200/70 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-indigo-600 text-white font-bold text-sm flex items-center justify-center">
+                  AR
+                </div>
+                <div>
+                  <p class="text-sm font-bold text-slate-900">Aarav Rao</p>
+                  <p class="text-xs text-slate-500">Verified Buyer &bull; Software Engineer</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="rounded-2xl bg-slate-50 border border-slate-200/80 p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-1 text-amber-400 mb-3">
+                  <span>&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                </div>
+                <p class="text-sm text-slate-700 leading-relaxed">
+                  &ldquo;Cleanest desk upgrade I&apos;ve bought this year. The Minimalist Mechanical Keyboard and Aluminum Stand feel rock-solid right out of the box.&rdquo;
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-slate-200/70 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-emerald-600 text-white font-bold text-sm flex items-center justify-center">
+                  MK
+                </div>
+                <div>
+                  <p class="text-sm font-bold text-slate-900">Maya Kapoor</p>
+                  <p class="text-xs text-slate-500">Verified Buyer &bull; Product Designer</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="rounded-2xl bg-slate-50 border border-slate-200/80 p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-1 text-amber-400 mb-3">
+                  <span>&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                </div>
+                <p class="text-sm text-slate-700 leading-relaxed">
+                  &ldquo;Checkout was super smooth, free shipping kicked in automatically, and the Pro Wireless Game Controller works seamlessly on both PC and console.&rdquo;
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-slate-200/70 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-violet-600 text-white font-bold text-sm flex items-center justify-center">
+                  DL
+                </div>
+                <div>
+                  <p class="text-sm font-bold text-slate-900">Daniel Lin</p>
+                  <p class="text-xs text-slate-500">Verified Buyer &bull; Content Creator</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer class="bg-white border-t border-slate-200 mt-auto">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-500">
-        <p>&copy; <span id="year"></span> ShopAlpha &mdash; CodeAlpha Internship Project.</p>
-        <p>Built with Express.js, MongoDB, and Vanilla JS.</p>
-      </div>
-    </footer>
+    <div id="footer"></div>
 
     <script src="js/api.js"></script>
     <script src="js/cart.js"></script>

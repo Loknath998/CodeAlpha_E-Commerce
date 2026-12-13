@@ -1,7 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
   CartStore.renderNavbar('');
-  const yearEl = document.getElementById('year');
-  if (yearEl) yearEl.textContent = new Date().getFullYear();
+  CartStore.renderFooter();
 
   const container = document.getElementById('success-container');
   const params = new URLSearchParams(window.location.search);

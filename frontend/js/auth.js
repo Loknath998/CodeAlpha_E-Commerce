@@ -1,5 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
   CartStore.renderNavbar('login');
+  CartStore.renderFooter();
 
   const params = new URLSearchParams(window.location.search);
   const rawRedirect = params.get('redirect') || 'index.html';

@@ -1,7 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
   CartStore.renderNavbar('cart');
-  const yearEl = document.getElementById('year');
-  if (yearEl) yearEl.textContent = new Date().getFullYear();
+  CartStore.renderFooter();
 
   const contentEl = document.getElementById('cart-content');
 
@@ -39,11 +38,12 @@ document.addEventListener('DOMContentLoaded', () => {
             .map(
               (item) => `
               <div class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center gap-4">
-                <a href="product.html?id=${encodeURIComponent(item.productId)}" class="w-full sm:w-24 h-24 bg-slate-50 rounded-xl p-2 flex-shrink-0 flex items-center justify-center">
+                <a href="product.html?id=${encodeURIComponent(item.productId)}" class="w-full sm:w-24 h-24 bg-slate-100 rounded-xl overflow-hidden flex-shrink-0 block">
                   <img
                     src="${AppAPI.escapeHtml(AppAPI.resolveImageUrl(item.imageUrl))}"
                     alt="${AppAPI.escapeHtml(item.name)}"
-                    class="max-h-full object-contain"
+                    onerror="this.src='${AppAPI.FALLBACK_IMAGE}'"
+                    class="w-full h-full object-cover"
                   />
                 </a>
 

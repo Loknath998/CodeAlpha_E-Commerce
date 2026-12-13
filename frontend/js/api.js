@@ -1,10 +1,9 @@
 (function (global) {
   const TOKEN_KEY = 'codealpha_token';
   const USER_KEY = 'codealpha_user';
+  const FALLBACK_IMAGE =
+    'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80';
 
-  /**
-   * Determine API origin cleanly whether served by Express or a static dev server.
-   */
   function getBackendOrigin() {
     if (
       window.location.protocol === 'file:' ||
@@ -21,7 +20,7 @@
   }
 
   function resolveImageUrl(imageUrl) {
-    if (!imageUrl) return 'images/headphones.svg';
+    if (!imageUrl) return FALLBACK_IMAGE;
     if (imageUrl.startsWith('http://') || imageUrl.startsWith('https://')) {
       return imageUrl;
     }
@@ -77,11 +76,8 @@
     const data = await response.json().catch(() => ({}));
 
     if (!response.ok) {
-      if (response.status === 401) {
-        // Clear stale credentials if server rejects token
-        if (token && path !== '/api/auth/login') {
-          clearAuth();
-        }
+      if (response.status === 401 && token && path !== '/api/auth/login') {
+        clearAuth();
       }
       throw new Error(data.message || `Request failed with status ${response.status}`);
     }
@@ -103,6 +99,7 @@
   }
 
   global.AppAPI = {
+    FALLBACK_IMAGE,
     apiFetch,
     resolveImageUrl,
     getToken,

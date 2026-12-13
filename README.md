@@ -5,7 +5,7 @@ A full-stack e-commerce web application built for the **CodeAlpha Full-Stack Dev
 ## Features
 
 - **User Registration & Login**: Password hashing with `bcryptjs` and stateless JWT authentication (`POST /api/auth/register`, `POST /api/auth/login`).
-- **Product Listings**: 8 seeded sample products stored in MongoDB with search, category filters, stock tracking, and responsive product cards.
+- **Product Listings**: 24 seeded sample products across 8 categories (`Audio`, `Peripherals`, `Accessories`, `Lifestyle`, `Bags`, `Wearables`, `Gaming`, `Smart Home`) stored in MongoDB with search, category filters, ratings, badges, and stock tracking.
 - **Product Details Page**: Dedicated single-product view with full description, live stock count, quantity selector, and "Add to Cart" action.
 - **Shopping Cart (`localStorage`)**: Persistent client-side cart supporting item quantity updates, item removal, live navbar badge count, and order summary calculation.
 - **Order Processing**: Authenticated checkout (`POST /api/orders`) with server-side price calculation, atomic stock decrement, order creation in MongoDB, cart clearing, and an order confirmation page.

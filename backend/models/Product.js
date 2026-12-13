@@ -17,6 +17,10 @@ const productSchema = new mongoose.Schema(
       required: [true, 'Product price is required'],
       min: [0, 'Price cannot be negative'],
     },
+    originalPrice: {
+      type: Number,
+      min: [0, 'Original price cannot be negative'],
+    },
     imageUrl: {
       type: String,
       required: [true, 'Product image URL is required'],
@@ -32,6 +36,22 @@ const productSchema = new mongoose.Schema(
       type: String,
       trim: true,
       default: 'General',
+    },
+    badge: {
+      type: String,
+      enum: ['Sale', 'New', null],
+      default: null,
+    },
+    rating: {
+      type: Number,
+      min: 0,
+      max: 5,
+      default: 4.7,
+    },
+    reviewCount: {
+      type: Number,
+      min: 0,
+      default: 64,
     },
   },
   {
