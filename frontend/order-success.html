@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Confirmed | ShopAlpha</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <div id="navbar"></div>
+
+    <main class="flex-1 max-w-3xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div id="success-container" class="bg-white rounded-3xl border border-slate-200 shadow-sm p-8 sm:p-10 text-center">
+        <!-- Populated by js/order-success.js -->
+      </div>
+    </main>
+
+    <footer class="bg-white border-t border-slate-200 mt-auto">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 text-center text-sm text-slate-500">
+        &copy; <span id="year"></span> ShopAlpha &mdash; CodeAlpha Internship Project.
+      </div>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/order-success.js"></script>
+  </body>
+</html>

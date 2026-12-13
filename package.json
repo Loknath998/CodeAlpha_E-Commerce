@@ -1,0 +1,31 @@
+{
+  "name": "codealpha-ecommerce",
+  "version": "1.0.0",
+  "description": "Basic full-stack e-commerce web application built with Node.js, Express, MongoDB, and vanilla HTML/CSS/JS for the CodeAlpha internship.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "seed": "node backend/seed.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "express",
+    "mongodb",
+    "mongoose",
+    "codealpha"
+  ],
+  "author": "Loknath M",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
